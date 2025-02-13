@@ -1,0 +1,16 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"D:/GitHub/UE5-TEST-PROJECT/Telekinesis_Test/Content/ThirdPerson/Blueprints/BP_TelekinesisActor.uasset",
+				"D:/GitHub/UE5-TEST-PROJECT/Telekinesis_Test/Content/ThirdPerson/Blueprints/BP_ThirdPersonGameMode.uasset",
+				"D:/GitHub/UE5-TEST-PROJECT/Telekinesis_Test/Content/ThirdPerson/Input/Actions/IA_Telekinesis.uasset",
+				"D:/GitHub/UE5-TEST-PROJECT/Telekinesis_Test/Content/ThirdPerson/Input/IMC_Default.uasset",
+				"D:/GitHub/UE5-TEST-PROJECT/Telekinesis_Test/Content/__ExternalActors__/ThirdPerson/Maps/ThirdPersonMap/C/AO/RZXEGOSTEWQBQDLYPQCDRY.uasset"
+			]
+		}
+	]
+}
